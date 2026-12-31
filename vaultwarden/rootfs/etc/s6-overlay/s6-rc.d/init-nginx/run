@@ -19,3 +19,9 @@ if bashio::config.true 'ssl'; then
 else
     mv /etc/nginx/servers/direct.disabled /etc/nginx/servers/direct.conf
 fi
+
+# NGINX doesn't start if it has to listen on IPv6 while the kernel lacks it
+if ! bashio::fs.file_exists '/proc/net/if_inet6'; then
+    find /etc/nginx/servers -type f -name '*.conf' \
+        -exec sed -i '/listen \[::\]/d' {} +
+fi
