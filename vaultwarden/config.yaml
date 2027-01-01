@@ -13,6 +13,7 @@ ports:
   7277/tcp: 7277
 ports_description:
   7277/tcp: Vaultwarden Web interface
+watchdog: "[PROTO:ssl]://[HOST]:[PORT:7277]/alive"
 map:
   - ssl
 options:
