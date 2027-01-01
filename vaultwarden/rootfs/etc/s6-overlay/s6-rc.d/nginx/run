@@ -1,9 +1,9 @@
 #!/command/with-contenv bashio
 # ==============================================================================
 # Home Assistant Community App: Vaultwarden
-# Runs the Nginx daemon
+# Runs the NGINX daemon
 # ==============================================================================
 bashio::net.wait_for 80
-bashio::log.info "Starting NGinx..."
+bashio::log.info "Starting NGINX..."
 
 exec nginx

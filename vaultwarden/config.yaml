@@ -9,6 +9,9 @@ init: false
 arch:
   - aarch64
   - amd64
+backup_exclude:
+  - "icon_cache"
+  - "tmp"
 ports:
   7277/tcp: 7277
 ports_description:
