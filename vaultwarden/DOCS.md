@@ -50,7 +50,7 @@ log_level: info
 ssl: false
 certfile: fullchain.pem
 keyfile: privkey.pem
-request_size_limit: 10485760
+request_size_limit: 20971520
 ```
 
 **Note**: _This is just an example, don't copy and paste it! Create your own!_
@@ -94,13 +94,13 @@ The private key file to use for SSL.
 
 ### Option: `request_size_limit`
 
-By default the API calls are limited to 10MB. This should be sufficient for
+By default the API calls are limited to 20MB. This should be sufficient for
 most cases, however if you want to support large imports, this might be
 limiting you. On the other hand you might want to limit the request size to
 something smaller than that to prevent API abuse and possible DOS attack,
 especially if running with limited resources.
 
-To set the limit, you can use this setting: 10MB would be `10485760`.
+To set the limit, you can use this setting: 20MB would be `20971520`.
 
 ## Known issues and limitations
 
